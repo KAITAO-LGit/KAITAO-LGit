@@ -35,17 +35,6 @@ TypeScript / Electron / Vue 3 / Python
 
 ### 精选项目
 
-**[LANStream-Pro](https://github.com/KAITAO-LGit/LANStream-Pro)** — 局域网媒体服务器
-
-`Node.js` · `Express` · `Redis` · `SQLite` · `Socket.IO`
-
-面向家庭与小团队的一站式媒体中心：HLS 转码与多格式播放、智能缩略图、按类型归档的文件管理、JWT + Refresh Token 权限体系，以及含 NVIDIA GPU 占用的实时系统监控。
-
-**[ViVe-Assistive-Tool](https://github.com/KAITAO-LGit/ViVe-Assistive-Tool)** — Windows 隐藏功能管理工具
-
-`Python` · `tkinter` · `PowerShell`
-
-一键启用或禁用 ViVeTool 特性：自动检索工具路径、功能 ID 管理、中英双语界面、完整操作日志，并自动检测与申请管理员权限。
 
 ### 在做的事
 
