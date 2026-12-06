@@ -54,9 +54,4 @@ TypeScript / Electron / Vue 3 / Python
 - 持续打磨 LANStream-Pro 的转码与权限模块
 
 <div align="center">
-
-![Followers](https://img.shields.io/github/followers/KAITAO-LGit?style=flat-square&color=000000&label=followers)
-![Stars](https://img.shields.io/github/stars/KAITAO-LGit?style=flat-square&color=000000&label=stars)
-![Last commit](https://img.shields.io/github/last-commit/KAITAO-LGit/LANStream-Pro?style=flat-square&color=000000&label=LANStream-Pro)
-
 </div>
