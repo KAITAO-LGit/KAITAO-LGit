@@ -55,9 +55,8 @@ TypeScript / Electron / Vue 3 / Python
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KAITAO-LGit&show_icons=true&hide_border=true&hide_title=true&theme=github_dark&card_width=520" />
-  <img src="https://github-readme-stats.vercel.app/api?username=KAITAO-LGit&show_icons=true&hide_border=true&hide_title=true&theme=default&card_width=520" alt="GitHub Stats" />
-</picture>
+![Followers](https://img.shields.io/github/followers/KAITAO-LGit?style=flat-square&color=000000&label=followers)
+![Stars](https://img.shields.io/github/stars/KAITAO-LGit?style=flat-square&color=000000&label=stars)
+![Last commit](https://img.shields.io/github/last-commit/KAITAO-LGit/LANStream-Pro?style=flat-square&color=000000&label=LANStream-Pro)
 
 </div>
