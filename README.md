@@ -1,6 +1,6 @@
 <div align="center">
 
-## Leo kai Tate · TCRAPGM
+## Leo kai Tate · KAITAO
 
 全栈开发 · 桌面端工程 · 系统工具
 TypeScript / Electron / Vue 3 / Python
