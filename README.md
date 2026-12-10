@@ -24,6 +24,8 @@
 [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
+> 大部分工程在不公开的仓库里，上面的数字只反映公开的那一部分。卡片由 GitHub Actions 每天自动刷新。
+
 ---
 
 ### 🛠️ Tech Stack & Tools
