@@ -11,20 +11,17 @@
 ### 👋 About Me
 
 - 🧑‍💻 我是 **KAITAO**（Leo kai Tate），全栈开发，主做桌面端。
-- 🖥️ 主要做三件事：**Electron + Vue 3 + TypeScript** 桌面应用、本地 AI 工具链、Windows 系统层的小工具。
-- 🔒 一个固定的取舍：**数据默认留在这台机器上**——记账只写本机 SQLite，优化工具只调本机 PowerShell，模型跑在自己的显卡上，对话不出网。
-- 🧩 从界面到打包、从脚本到服务端，习惯一个人把整条链路走完，也习惯为了一个边界情况反复拆问题。
-- 📮 邮件：**LKT1904@outlook.com**
+- 🖥️ **Electron + Vue 3 + TypeScript** 桌面应用、本地 AI 工具链、Windows 系统层工具。
+- 🔒 数据默认留在这台机器上：记账只写本机 SQLite，优化只调本机 PowerShell，模型跑自己的显卡。
+- 📮 **LKT1904@outlook.com**
 
 ---
 
 ### 📊 GitHub Stats
 
 [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
-> 大部分工程在不公开的仓库里，上面的数字只反映公开的那一部分。卡片由 GitHub Actions 每天自动刷新。
+> 大部分工程在私有仓库里，统计只反映公开的那一部分；卡片由 GitHub Actions 每天刷新。
 
 ---
 
@@ -68,14 +65,6 @@
 
 另有几个单点工具：启动项管理器（`WindowsStartup-Management`，把注册表、启动文件夹、计划任务、服务四类自启入口合成一张表）、嗅探盒（`SniffBox`，Android 原生资源嗅探下载）、官网站点控制台（`Website-Management`）、[ViVeTool Manager](https://github.com/KAITAO-LGit/ViVe-Assistive-Tool)（Python + 图形界面，公开）。
 
----
-
-### 🚧 在做的事
-
-- 本地 AI 桌面端：模型加载、推理链路与显存占用之间的平衡，以及「把模型装起来」和「把它用起来」怎么不重复做一遍
-- 记账与效率类 Electron 应用：数据本地优先，交互尽量零打扰
-- 继续打磨 LANStream Pro 的转码与权限模块、Porthole 的隧道与安全策略
-
 <div align="center">
-<sub>一个人走完整条链路 · LKT1904@outlook.com</sub>
+<sub>LKTAQR</sub>
 </div>
