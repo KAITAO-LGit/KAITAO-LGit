@@ -21,7 +21,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           UTC_OFFSET: 8
-          EXCLUDE: ""
+          EXCLUDE: "TeX,Batchfile,NSIS"
           AUTO_PUSH: true
           # 只生成用到的那套主题，避免仓库里堆满无用 SVG
           THEME: "tokyonight"
