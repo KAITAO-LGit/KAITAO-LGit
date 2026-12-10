@@ -10,9 +10,8 @@
 
 ### 👋 About Me
 
-- 🧑‍💻 我是 **KAITAO**（Leo kai Tate），全栈开发，主做桌面端。
-- 🖥️ **Electron + Vue 3 + TypeScript** 桌面应用、本地 AI 工具链、Windows 系统层工具。
-- 🔒 数据默认留在这台机器上：记账只写本机 SQLite，优化只调本机 PowerShell，模型跑自己的显卡。
+- 🧑‍💻 我是 **KAITAO**（Leo kai Tate）
+- 🖥️ **Electron + Vue 3 + TypeScript**
 - 📮 **LKT1904@outlook.com**
 
 ---
@@ -63,7 +62,7 @@
 | **LANFileHub** | 一台 Windows 变成本地文件中心，桌面窗口、浏览器、Android 共用一套 REST + WS 协议 | Electron · WebSocket · Android |
 | **[LANStream Pro](https://github.com/KAITAO-LGit/LANStream-Pro)** | 局域网媒体服务器：HLS 转码、智能缩略图、文件管理、JWT 权限与实时监控 | Node.js · HLS · JWT |
 
-另有几个单点工具：启动项管理器（`WindowsStartup-Management`，把注册表、启动文件夹、计划任务、服务四类自启入口合成一张表）、嗅探盒（`SniffBox`，Android 原生资源嗅探下载）、官网站点控制台（`Website-Management`）、[ViVeTool Manager](https://github.com/KAITAO-LGit/ViVe-Assistive-Tool)（Python + 图形界面，公开）。
+另有几个单点工具：启动项管理器（`WindowsStartup-Management`把注册表、启动文件夹、计划任务、服务四类自启入口合成一张表）、嗅探盒（`SniffBox`，Android 原生资源嗅探下载）、官网站点控制台（`Website-Management`）、[ViVeTool Manager](https://github.com/KAITAO-LGit/ViVe-Assistive-Tool)（Python + 图形界面，公开）。
 
 <div align="center">
 <sub>LKTAQR</sub>
