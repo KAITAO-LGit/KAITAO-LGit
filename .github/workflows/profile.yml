@@ -1,0 +1,30 @@
+name: GitHub-Profile-Summary-Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # 每天 UTC 0 点（北京时间 8 点）刷新一次
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"
+          UTC_OFFSET: 8
+          EXCLUDE: ""
+          AUTO_PUSH: true
+          # 只生成用到的那套主题，避免仓库里堆满无用 SVG
+          THEME: "tokyonight"
+          ANIMATION: ""
+          DURATION: ""
+          NAME: "KAITAO"
