@@ -2,7 +2,7 @@ name: GitHub-Profile-Summary-Cards
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 每天 UTC 0 点（北京时间 8 点）刷新一次
+    - cron: "0 0 * * *" # refresh daily at 00:00 UTC (08:00 UTC+8)
   workflow_dispatch:
 
 jobs:
@@ -23,7 +23,7 @@ jobs:
           UTC_OFFSET: 8
           EXCLUDE: "TeX,Batchfile,NSIS"
           AUTO_PUSH: true
-          # 只生成用到的那套主题，避免仓库里堆满无用 SVG
+          # only generate the theme actually used, to avoid a pile of unused SVGs
           THEME: "tokyonight"
           ANIMATION: ""
           DURATION: ""

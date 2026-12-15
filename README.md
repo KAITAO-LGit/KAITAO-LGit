@@ -10,7 +10,7 @@
 
 ### 👋 About Me
 
-- 🧑‍💻 我是 **KAITAO**（Leo kai Tate）
+- 🧑‍💻 **KAITAO** (Leo kai Tate) — full-stack developer, focused on desktop.
 - 🖥️ **Electron + Vue 3 + TypeScript**
 - 📮 **LKT1904@outlook.com**
 
@@ -20,7 +20,7 @@
 
 [![](https://raw.githubusercontent.com/KAITAO-LGit/KAITAO-LGit/main/profile-summary-card-output/tokyonight/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
-> 大部分工程在私有仓库里，统计只反映公开的那一部分；卡片由 GitHub Actions 每天刷新。
+> Most projects live in private repositories, so the stats above cover only the public ones. Cards refresh daily via GitHub Actions.
 
 ---
 
@@ -51,18 +51,18 @@
 
 ---
 
-### 🧩 精选项目
+### 🧩 Selected Projects
 
-| 项目 | 一句话 | 技术 |
+| Project | One-liner | Stack |
 | --- | --- | --- |
-| **本地智核** · Local AI Model | 在一台干净的 Windows 上把本地大模型装起来、聊起来：装模型、跑推理、接端点，两个客户端一条链路 | Electron · Vue 3 · llama.cpp |
-| **简账记 PRO** · Simple-Ledger | 账本只落在本机 SQLite，不注册、不联网存储；手机与 Windows 在同一局域网内加密同步 | Kotlin · Compose · Electron |
-| **Win Tuning** | 清理、体检、加速收进一个窗口：先读系统状态，你勾选，确认后才动手 | Electron 45 · Vue 3.5 · TS 5.9 |
-| **Porthole 舷窗** | 把内网的 TCP / UDP / HTTP / HTTPS / WebSocket 服务发布到公网，隧道与加密都在一个桌面端里 | Electron · Node · AES-256-GCM |
-| **LANFileHub** | 一台 Windows 变成本地文件中心，桌面窗口、浏览器、Android 共用一套 REST + WS 协议 | Electron · WebSocket · Android |
-| **[LANStream Pro](https://github.com/KAITAO-LGit/LANStream-Pro)** | 局域网媒体服务器：HLS 转码、智能缩略图、文件管理、JWT 权限与实时监控 | Node.js · HLS · JWT |
+| **Local AI Model** | Brings a local LLM up and running on a clean Windows box: model setup, inference and endpoint access — two clients on one pipeline | Electron · Vue 3 · llama.cpp |
+| **Simple-Ledger PRO** | Books stay in local SQLite only: no signup, no cloud storage; encrypted LAN sync between Android and Windows | Kotlin · Compose · Electron |
+| **Win Tuning** | Cleanup, health check and tweaks in one window: read the system first, you pick the checkboxes, then it acts | Electron 45 · Vue 3.5 · TS 5.9 |
+| **Porthole** | Expose internal TCP / UDP / HTTP / HTTPS / WebSocket services publicly; tunnels and encryption live in one desktop app | Electron · Node · AES-256-GCM |
+| **LANFileHub** | Turns a Windows PC into a local file center: desktop app, browser and Android share one REST + WS API | Electron · WebSocket · Android |
+| **[LANStream Pro](https://github.com/KAITAO-LGit/LANStream-Pro)** | LAN media server: HLS transcoding, smart thumbnails, file management, JWT access control and live monitoring | Node.js · HLS · JWT |
 
-另有几个单点工具：启动项管理器（`WindowsStartup-Management`把注册表、启动文件夹、计划任务、服务四类自启入口合成一张表）、嗅探盒（`SniffBox`，Android 原生资源嗅探下载）、官网站点控制台（`Website-Management`）、[ViVeTool Manager](https://github.com/KAITAO-LGit/ViVe-Assistive-Tool)（Python + 图形界面，公开）。
+A few smaller single-purpose tools: Startup Manager (`WindowsStartup-Management`) — one table for registry Run keys, startup folder, scheduled tasks and services; SniffBox (`SniffBox`) — native Android resource sniffer and downloader; Website Management console (`Website-Management`); [ViVeTool Manager](https://github.com/KAITAO-LGit/ViVe-Assistive-Tool) — Python GUI, public.
 
 <div align="center">
 <sub>LKTAQR</sub>
