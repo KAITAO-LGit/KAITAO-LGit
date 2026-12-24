@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Electron+%2F+Vue+3+%2F+TypeScript;Local-first+desktop+apps;Windows+system+tools" alt="Typing SVG" />
+<p align="center">  
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=KAITAO-LGit;👨‍🎨 Leo kai Tate;Electron+%2F+Vue+3+%2F+TypeScript;Local-first+desktop+apps;Windows+system+tools" alt="Typing SVG" />
 </p>
 
 <p align="center">
